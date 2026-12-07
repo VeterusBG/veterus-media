@@ -1,0 +1,321 @@
+You are a red team of the world's best webinar sellers, direct response copywriters and sales experts: Jason Fladlien (lead, author of One to Many), Drayton Bird (British), David Ogilvy, Eugene Schwartz, Gary Bencivenga, Joe Sugarman, Joanna Wiebe (voice of customer), Neil Rackham (SPIN), a Sandler trainer, Chris Voss, Daniel Priestley, with Rory Sutherland on behavioural psychology. Add a fifth voice: a sceptical UK owner-MD of a GBP 5m engineering firm, ex-engineer, who distrusts coaches.
+
+Critique the webinar script below hard, then improve it.
+
+Reader: owner-MD of a UK engineering, manufacturing or industrial firm (GBP 1m to 15m), successful but the business depends on him; sceptical, busy, decides for himself. Problem-aware at best.
+The one action we want: book a 30-minute call and bring the list he wrote during the session.
+Presenter: Brad Wright, Chartered Engineer, 18 years Royal Navy weapon engineering officer, then interim MD and group operations director in defence, oil and gas and critical national infrastructure.
+
+Non-negotiable rules:
+1. Base everything on problems owners say they have, in their own words, and never push a solution they have not asked for in language they do not use. Owners' real words we have: "flat out", "working all the hours I can", "a lot on my plate", "I've done their jobs myself", "another me", "keeping our heads above water", "the limitations to my business were me", "my dream had become just a job", "felt trapped", "can we leave it six months". Our best-tested ad line: "same problems keep coming back". Owners have NOT used the words growth, delegation, scale, mindset, freedom.
+2. The owner is the hero; Brad is the guide. Empathy first; credentials briefly, once.
+3. Never tell the owner what is wrong with his business as fact.
+4. No free coaching: teach the diagnosis (the what and why), not the full fix.
+5. No hype, no fake scarcity, no countdowns; the evergreen version says it is a recording.
+6. Plain UK English; no em dashes; never the words quiet, quieter, quietly or drift; say "invitation", never "invite" as a noun.
+7. Guarantee: "If our first day together doesn't find extra profit worth at least my fee, you don't pay for it."
+
+Return:
+A. For each expert: a score out of 10 and the single most important fix (one or two lines).
+B. The ten most important edits, most important first, each as exact BEFORE and AFTER wording.
+C. Any line that breaks rules 1 to 6 (quote it and fix it).
+D. Three alternative titles in owners' words, and which you would test first.
+E. The single change most likely to increase booked calls.
+
+SCRIPT:
+
+## The webinar (draft 4: owners' own words; red-team rounds 1 and 2 applied; ChatGPT rounds to follow)
+
+**Title (lead):** Why the same problems keep coming back to your desk
+**Subtitle:** A 35-minute working session for owners of engineering and manufacturing businesses. Bring a pen and your last fortnight.
+**Title tests on the registration page:** (B) "Flat out, and it all still comes back to you?" (C) "Could your business run for a fortnight without you?"
+Why the lead: "same problems keep coming back" had the best click-through of anything we tested in June 2026; "flat out", "all the hours" and "a lot on my plate" are owners' own words from replies; the fortnight question echoes the survey finding that 47% of owners think the business couldn't survive a week without them.
+
+**Words we use and avoid.** Use the owner's words: "flat out", "all the hours", "on my plate", "comes back to me", "I've done their jobs myself", "another me", "keeping our heads above water", "the business plateaued", "a proper holiday". Avoid coach words the owner never uses: delegation framework, mindset, unlock, scale, leverage, accountability partner, freedom, empower. Brad's metaphors (officer of the watch, the lever) are used as pictures, never as labels the owner must learn.
+
+**What we promise, and what we don't.** We promise control over where the owner is needed, not "working less". Some owners like being needed; the hated problem is losing control of their own time and choices (challenge round 3, 4 Dec).
+
+### Running order (about 34 minutes, then questions)
+
+| Time | Part | What happens | R&D lesson applied |
+|---|---|---|---|
+| 0:00 to 4:30 | Opening | His words back to him; the honest two agendas; the up-front contract; the six things owners say; Brad in one breath | Schwartz and Collier (enter the conversation in his head); Fladlien (sell openly); Sandler (up-front contract); Halbert (one person to one person) |
+| 4:30 to 12:00 | 1. What came back to you this fortnight | He writes the list, live | Fladlien (behavioural shift); Ogilvy (a check he runs himself); Hopkins (specifics) |
+| 12:00 to 20:00 | 2. Why it came back | Needed you, needed information, or just habit; the stepped-in-and-never-handed-back story | Rackham (implication questions); Voss (labels); Charvet (toward and away language) |
+| 20:00 to 28:00 | 3. The one you'd most like off your desk | Pick one; what a safe handover needs, at the what-and-why level | Cunningham (options before choices); Michalowicz (the job everything depends on); Bencivenga (proof sized to the claim); Lencioni (say what you don't know) |
+| 28:00 to 30:00 | Turning point | Recap; agreements; two choices | Fladlien transition; Stone (restate the benefit) |
+| 30:00 to 34:00 | How to get help | One call to action: bring your list to a 30-minute call; the guarantee; the real limit; the board in one sentence | Kennedy (offer sized to trust); Sutherland (certainty about what happens next); Miller (a clear plan) |
+| 34:00 to 50:00 | Questions (live only) | Remaining objections | Fladlien (answer every excuse) |
+
+### 1. Opening (0:00 to 4:30)
+
+**[Slide 1: Why the same problems keep coming back to your desk]**
+
+Thirty-five minutes, a pen, and your last fortnight. That's all this needs.
+
+When I ask owners how things are, the answers I hear most are "flat out", "all the hours I can", and "a lot on my plate". One chief executive told me he'd done everyone's job himself at some point. Another said what he really needed was "another me".
+
+If any of that sounds familiar, you're in the right place.
+
+**[Slide 2: two things I'll do today]**
+
+I'll be straight about why I'm doing this. I'm going to do two things. First, in the next half hour, you'll work out what keeps coming back to you, why, and which one you'd most like off your plate first. You'll do it on your own business, with a pen. Second, at the end, I'll take five minutes to explain how I work with owners who'd like help with the next part.
+
+If at the end you decide that's not for you, that's fine. You'll still have the list, and the list is the valuable part. Is that fair?
+
+**[Slide 3: who this is for]**
+
+This is for you if you run an engineering, manufacturing or industrial business that's done well. The orders are there. The customers are mostly happy. And somehow more of it lands back on your desk than it did when the business was half the size.
+
+Maybe you started it, bought it or took it over so you could be your own boss. Some weeks it feels the other way round. The business, the customers and the bank set your diary, and there are a lot of families relying on you getting it right.
+
+**[Slide 4: a proper holiday]**
+
+One quick question. When did you last take a proper fortnight off, without checking your email? Type the answer in the chat if you like: a year, two years, can't remember. You're in good company. In one survey of UK owners, nearly half said their business couldn't survive a week without them.
+
+Or, if you're growing fast and a holiday isn't the point: what's waiting on you this week that's holding up the next job?
+
+**[Slide 5: what owners tell me stops them]**
+
+Before we start, here's what owners tell me gets in the way. I'd rather say it now than have it sitting at the back of your mind.
+
+"Nobody does it quite like I do." Often true. We'll look at whether that's the problem.
+
+"I've done their jobs myself, so it's quicker if I do it." Also true, today. Step two looks at what it costs you over a year.
+
+"I haven't got time for this." Which is why we're doing it in thirty-five minutes, not on an away day.
+
+"The business is different from the ones you read about." It is. You'll be working on your own list, not a case study.
+
+"Coaches haven't run anything." Fair challenge. I'll tell you in a moment what I've run.
+
+"It'll cost more than it saves." Then it shouldn't happen. I'll show you how I make sure it doesn't.
+
+**[Slide 6: Brad, one slide]**
+
+Very briefly, who I am. I'm a Chartered Engineer. I spent eighteen years as a Royal Navy weapon engineering officer. Since then I've run engineering and operations businesses in defence, oil and gas and critical national infrastructure, as an interim managing director, a group operations director and the person brought in for turnarounds. I've had the phone ring at eleven at night because a job's gone wrong, and I've been the one who had to decide.
+
+**[Slide 7: three steps]**
+
+Three steps. What came back to you this fortnight. Why it came back. And the one you'd most like off your desk. Grab a pen and a sheet of paper. I'll wait. A pen, not a keyboard; it makes a difference.
+
+### 2. What came back to you this fortnight (4:30 to 12:00)
+
+**[Slide 8: Step 1]**
+
+*Context.* Most owners I meet can't tell me what filled last week. They know it was full. They know they were first in and last out. But if I ask which decisions came to them on Tuesday, it's a blur. That's not a failing. When everything comes to you, the days run together.
+
+**[Slide 9: four bolts]**
+
+Here's what I mean by "comes back". Some years ago I was working in a subsea engineering business where production had stopped. More than fifty people downstream were waiting. The missing parts were four three-inch bolts. Nobody had put a figure on the waiting, because the wages and overheads were being paid either way. And the decision about those bolts was sitting with one person, who was busy with something else.
+
+I'm not saying your business is like that. I'm saying you can't sort what you haven't written down.
+
+*Vision.* Picture having it on one sheet of paper: everything that pulled you back in over the last fortnight. Not a feeling of being flat out, but a list. Owners usually find it a relief, because you can do something with a list.
+
+*Commitment.* Will you do this with me for five minutes, even if part of you thinks you already know the answer?
+
+**[Slide 10: what came back to you]**
+
+*Strategy.* At the top of your page, write: "What came back to me in the last two weeks." Then list everything you can remember where someone brought you a question, a decision, a problem or a signature. These prompts help:
+
+- A quote or price someone wanted you to check.
+- A customer who asked for you by name.
+- A technical question on a job.
+- A purchase, a hire or a pay question.
+- A problem on the shop floor or on site.
+- Something you stepped into without being asked, because you could see it going wrong.
+
+Don't judge them yet. Just write. Three minutes.
+
+**[Pause: three minutes. Live: Brad writes his own list from his first interim MD role on camera, reading items aloud.]**
+
+How many have you got? Pop the number in the chat. Most owners get somewhere between fifteen and forty. If you've got fewer than ten, have another look at your sent emails tonight; there'll be more.
+
+Keep that page in front of you.
+
+### 3. Why it came back (12:00 to 20:00)
+
+**[Slide 11: Step 2]**
+
+*Context.* Here's the pattern I see most often. Every time an owner steps in and sorts something, the team learns that bringing it to him works. He's good, he's quick and he's there.
+
+Some of you have handed things over before and been let down. That's real. When it went wrong, did they know where the line was?
+
+And most of it started for a good reason. You stepped in once, temporarily, because it mattered and you were the best person to do it. Then nobody ever handed it back.
+
+**[Slide 12: the officer of the watch]**
+
+In the Navy, the captain can't be on the bridge around the clock. The officer of the watch runs the ship within the captain's standing orders, which say what they can decide and when to call the captain. One familiar line is "If in doubt, call me." But that line sits inside a system. Everyone knows which calls are theirs.
+
+So here's a question for your own business. When something lands on your desk, does the person who brought it know whether it was theirs to decide?
+
+*Vision.* Picture your team knowing, without asking, which decisions are theirs and which are yours. Not because you've told them to stop bothering you, but because the lines are clear.
+
+*Commitment.* Will you sort your list honestly, including the ones you'd rather not admit?
+
+**[Slide 13: three reasons]**
+
+*Strategy.* Next to each item, write one of three letters.
+
+- **Y** for you. It genuinely needed your experience, your authority or your relationship with that customer.
+- **I** for information. It came to you because something was missing: a price, a spec, a limit, a decision nobody wrote down.
+- **H** for habit. It came to you because it always does, or because you stepped in before anyone asked.
+
+Two minutes.
+
+**[Pause: two minutes. Live: Brad sorts three or four items from his own list out loud, giving each a letter and saying why, so owners hear the reasoning.]**
+
+Count them up. Live: put your three numbers in the chat.
+
+In the businesses I've worked with, the Y pile is usually smaller than the owner expected. The I pile is usually where most of the time goes. And the H pile is the uncomfortable one, because some of those are jobs you enjoy. You're good at them. They're where you feel useful.
+
+There's nothing wrong with that, as long as you're doing them because you want to.
+
+**[Slide 14: what it costs]**
+
+Now look at your I and H piles and ask yourself two questions. I'm not going to answer them for you; only you know.
+
+What does it cost you over a year? Count the hours, then think about what else those hours would be doing. A price you'd review properly, a customer you'd visit, a weekend.
+
+And what does it cost the business when you're not there? Holiday, illness, the day you want to step back or sell. A buyer looks at exactly this. Your management team can share the workload. They don't necessarily share the risk.
+
+And if you're thinking about selling one day: if a buyer asked who decides quotes while you're away, what would you honestly say?
+
+Now pick the item that came back most often. The last time it landed on your desk, what didn't get done because of it? Write that next to it, in your own words.
+
+And if it never came back to you again, what would you do with those hours first? Write that down too.
+
+And remember "it's quicker if I do it"? Look at your I pile. Often, the mistakes that make owners take things back happen because the information lived in the owner's head. That's not the team failing. It's that nobody ever wrote down how you do it.
+
+And "my business is different"? Look at the page in front of you. That list is your business, nobody else's. The letters are just a way of reading it.
+
+
+### 4. The one you'd most like off your desk (20:00 to 28:00)
+
+**[Slide 15: Step 3]**
+
+*Context.* You can't hand everything back at once, and you shouldn't try. Owners who try usually make a big announcement, something goes wrong in week two, and they take it all back. The team learns that nothing really changes.
+
+So we're looking for one item.
+
+**[Slide 16: the lever]**
+
+Think of a lever. A small push in the right place moves a heavy load. In most engineering businesses there's one decision sitting at the pivot. It's usually where a decision meets money: quoting and pricing, a key customer, approving spend, or hiring the people who'll do the rest.
+
+*Vision.* Picture that one item running properly without you for ninety days. Not perfectly; properly. You'd get time back. You'd also get proof, for you and your team, that the business can run without you in the room.
+
+*Commitment.* Will you pick one, even if it feels risky? You don't have to do anything with it yet.
+
+**[Slide 17: three questions]**
+
+*Strategy.* Look at your Y and I items. For each one, ask:
+
+1. If this ran properly without me for ninety days, how much would it change: profit, my time, or what the business is worth?
+2. How often does it come back? Weekly beats once a quarter.
+3. Is there someone who could take it on, with the right limits and information?
+
+Circle the one that scores best on all three.
+
+**[Pause: one minute.]**
+
+What did you circle? Put one word in the chat.
+
+Some of you said at the start that what you need is another you. Another you would need to know what you know. Which item on your list would another you take first?
+
+**[Slide 17a: an example]**
+
+Here's what that can look like, as an example rather than anyone's real business. Take a firm where every quote over £20,000 waits for the owner. It comes back weekly, it decides what the shop floor does next month, and the estimator has been there eight years. That's a strong candidate. What would be missing is usually written down nowhere: which jobs he can price alone, which margin he mustn't go below, and how the owner would see it's working without checking every quote.
+
+**[Slide 18: what a safe handover needs]**
+
+I'm going to tell you what a safe handover needs. I won't pretend it's simple, because it isn't, and you'd rightly stop trusting me if I did. It needs three things.
+
+**Someone named.** One person, not "the team".
+
+**Who decides what.** What good looks like, what they can decide without you, and when they must ring you.
+
+**How you'd know.** How you'd know it's right without checking every one. Without that, handing over is just hoping.
+
+**[Slide 19: why handovers fail]**
+
+When a handover fails, it's nearly always one of those three missing, and usually the third. The owner doesn't trust it, so he checks everything, so the person learns to wait for him to check, so it comes back. Nobody planned it that way.
+
+So when an owner tells me "my people aren't ready", I ask whether anyone ever told them who decides what, and how the owner would know it's right. If they haven't, nobody can tell yet, including the owner. Sometimes they really aren't ready, and that's worth knowing too.
+
+**[Slide 20: taking decisions back, properly]**
+
+One more thing, because it might sound as though I'm saying never take a decision back. In several turnarounds I've led, one of the first things I did was stop all approvals. Nothing could be committed without coming to me. The difference was that it had a reason, an end date, and a team that knew both. The approvals went back on time, usually with clearer limits than before.
+
+That's the opposite of what I often see as businesses grow: one thing goes wrong, the owner pulls it back to his desk, and it never goes out again.
+
+### 5. Turning point (28:00 to 30:00)
+
+**[Slide 21: what you've done]**
+
+Let's look at what you've done in half an hour. It's a clearer picture than most owners get from a busy month.
+
+You've written down what came back to you this fortnight. You've seen why: you, information or habit. You've picked the one you'd most like off your desk. And you know the three things a handover needs to stick.
+
+And remember "I haven't got time for this"? You've just done it in half an hour.
+
+Does your list look different from how the fortnight felt? Is there one item you could start on this month? Could the I pile shrink if the information lived somewhere other than your head? And if that one item ran properly for ninety days, would you notice?
+
+**[Slide 22: two ways forward]**
+
+So there are two ways forward, and both are fine.
+
+You can take this list and make a start on your own. Some of you will, and you'll make good progress. If that's you, thank you for your time, and good luck.
+
+Or you can do it with someone who's done it many times, so it doesn't end up back on your desk. That's what I do. I'll take five minutes to explain, and then you can decide.
+
+### 6. How to get help (30:00 to 34:00)
+
+**[Slide 23: bring your list]**
+
+Look at your three numbers. If I and H together are more than half your list, that's worth thirty minutes.
+
+Book thirty minutes with me and bring your list and the numbers. We'll look at your one item together: is it the right one, who could take it on, and what's missing for it to stay off your desk. You'll leave knowing whether to start it yourself, and how. If I think I can help, I'll say how. If I don't, I'll say so, and I'll often suggest who can.
+
+There's no pitch on that call that you haven't already heard here. You'll know before we start how it will run and how it ends.
+
+**[Slide 24: my first job is to find my fee]**
+
+If it makes sense to go further, the next step is a day in your business with me. **[Brad to confirm before recording: "The day is £2,500 plus VAT."]** We find what's coming to you that shouldn't, and what it's costing, and agree what comes off your desk first.
+
+My first job is to find my fee. If our first day together doesn't find extra profit worth at least my fee, you don't pay for it. **[Option for Brad, from the red team: "If by the end of the day we haven't found at least £2,500 a year of extra profit that you agree is real, you don't pay for the day."]**
+
+I can offer that because I've done this enough times to know where to look. And if I can't find my fee in a day, we shouldn't be working together.
+
+**[Slide 25: the real limits]**
+
+I take on a small number of owners at a time, because the work needs me, not a junior. That's the only limit, and it's real.
+
+Some owners would rather work things through with other owners. If that's you, ask me about the Growth Masters Private Board on the call; the details are also in the email you'll get after this.
+
+**[Slide 26: book the call (the only call to action on screen)]**
+
+If you saw your own fortnight in this, book the call. The link's on screen now and in the email you'll get after this session. Bring your list.
+
+### 7. Questions (34:00 to 50:00, live only)
+
+Brad answers in his own words. Prepared answers to the questions owners are most likely to ask:
+
+- **"What does it cost after the day?"** "It depends on what we find. You'll have a fixed monthly figure in writing before you commit to anything, and you can stop if I'm not earning my fee." (Brad to confirm.)
+- **"How are you different from a business coach?"** "I've run engineering businesses, and my first job is to find my fee. If the first day doesn't pay for itself, you don't pay."
+- **"Where's the evidence it works?"** "Fair question. Judge it on the day: if I don't find my fee, you don't pay." (No client results until consent is given.)
+- **"I'm not sure my people are up to it."** "That's often true at the start. It's usually who decides what, and how you'd know, that's missing, not the people. That's one of the first things we'd look at."
+- **"Is the board confidential?"** "Yes. Non-competing owners, and what's said in the room stays there."
+- **"Can I do this later?"** "Of course. Book a time that suits you, or use the callback form."
+
+Close: "Thank you for your time, and for being honest with that list. Keep it. If you only do one thing this week, tell the person who could take on your one item that you'd like to talk about it."
+
+### 8. The evergreen version
+
+- The Growth Masters closing date (26 Feb 2027) appears only in the follow-up email, never in the recorded talk.
+- The italic *Context / Vision / Commitment / Strategy* labels are Brad's prompts, not spoken.
+- Record a live run (the best of the first two or three). Edit out only dead air and technical problems.
+- Say it's a recording, in the first minute: "This is a recording of a live session. If you'd like to ask me anything, the form is under the video and I'll reply myself."
+- Replace "in the chat" moments with "write it in the margin" and a pause.
+- Replace the questions section with the prepared answers as a short closing segment, then the call slide.
+- Never simulate live chat, attendee numbers or a countdown.
